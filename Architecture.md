@@ -2,6 +2,11 @@
 
 A case brief tells the next stage which document to examine and what to retrieve. It can be prepared and checked locally before a live model is involved.
 
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/bedrock-caseops-control-tower/b5b7d4014170dbc5b286d6b53ef68c91acb340fb/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/bedrock-caseops-control-tower/b5b7d4014170dbc5b286d6b53ef68c91acb340fb/docs/visuals/workflow.svg" alt="The supervisor retrieves evidence before either agent runs. When no passages return, it skips analysis and validation.">
+</picture>
+
 ## Prepare a brief offline
 
 Use a fresh checkout of [the repository](https://github.com/NavidBroumandfar/bedrock-caseops-control-tower) with Python 3.12. Leave the S3 bucket settings unset for local storage. The command reads the included fixture and writes under `outputs/`.
